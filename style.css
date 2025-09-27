@@ -1,0 +1,220 @@
+html{
+    height: 200%;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+}
+.con{
+ margin-bottom: 3%;
+}
+.con1{
+    width: 100%;
+    padding: 15% auto;
+    margin-bottom: 70px;
+    background: url(images/bg-header-desktop.png)no-repeat center/cover;
+}
+.con1 img{
+    width: 5%;
+    margin: 30px;
+}
+ /* h1{
+    font-size: 54px;
+} */
+.con h1{
+    font-size: 38px;
+}
+.con1 p{
+    font-size: 24px;
+}
+.download,.grid{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.download button{
+    width: 250px;
+    height: 70px;
+    border: none;
+    border-radius: 50px;
+    padding: 5px auto;
+    font-size: 24px;
+    color: white;
+}
+.download .ios{
+    background: hsl(171, 66%, 44%);
+    box-shadow: 0px 5px 3px hsla(170, 98%, 19%, 0.911);
+}
+.download .mac{
+    background:  hsl(233, 100%, 69%);
+    box-shadow: 0px 5px 3px hsla(233, 64%, 50%, 0.822);
+}
+.text p,.g2 p{
+    font-size: 24px;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 3%;
+}
+.grid{
+    gap: 100px;
+    padding: 2%;
+}
+.gridtext{
+    text-align: start;
+}
+.gridtext .g1{
+    width: 70%;
+    font-size: 20px;
+}
+.con3 p{
+    width: 70%;
+}
+.con4 p{
+    width: 100%;
+}
+.grid2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.g2{
+    margin: auto;
+}
+.g2 p{
+    width: 70%;
+}
+.con5{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin: 90px auto;
+}
+.con5 img{
+width: 10%;
+}
+.footer{
+    margin-top: 5%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: hsla(240, 2%, 92%, 0.938);
+    padding: 5%;
+}
+.f1{
+    display: flex;
+    width: 100%;
+    gap: 10px;
+}
+.f1 li{
+    list-style: none;
+    text-transform: capitalize;
+    margin: 4px auto ;
+    font-size: 24px;
+    display: inline-block;
+    padding: 8px 10px;
+    justify-content:right ;
+    place-self: left;
+}
+.f1 nav{
+  width: 40%;
+}
+.f2{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+@media(max-width:375px){
+    .container{
+        width: 100%;
+        /* margin: auto;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        flex-direction: column; */
+    }
+    .con1 img{
+        width: 20%;
+    }
+    .download,.grid,.con5,.footer,.f1{
+        flex-direction: column;
+    }
+    .con{
+        padding: auto 20%;
+        margin-bottom: 20%;
+    }
+    .download button{
+        width:80%;
+        height: 50px;
+        margin: 4px auto;
+        font-size: 15px;
+    }
+    .con h1{
+        font-size: 32px;
+    }
+    .con1 p{
+        font-size: 18px;
+    }
+    .text p{
+        width: 80%;
+        line-height: 1.5;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+    .con2 img,.con3 img{
+        width: 100%;
+    }
+    .grid{
+        gap: 50px;
+    }
+    .gridtext{
+        text-align: center;
+    }
+    .gridtext .g1,.g2 p{
+        width: 100%;
+        font-size: 20px;
+    }
+    .con3 {
+        width: 70%;
+    }
+    .con3 p,.f1 nav{
+    width: 100%;
+    }
+    .grid2{
+        margin-top: 40px;
+        grid-template-columns: repeat(1,1fr);
+        gap: 20px;
+    }
+    .con5 img{
+        width: 50%;
+    }
+    .con5{
+        gap: 50px;
+    }
+    .f1 img{
+        width: 20%;
+    }
+    .f1{
+        justify-content: center;
+        align-items: center;
+    }
+    .f1 li{
+        display: block;
+    }
+    .f2{
+        gap: 50px;
+        padding: 3cqb;
+    }
+}
